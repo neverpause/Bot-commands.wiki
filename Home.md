@@ -1,35 +1,25 @@
-Welcome to the Bot-commands wiki!
+Welcome to the WaddieBot-commands wiki!
 
-All the Commands NightblueBot has are Listed here in order of who can use what command.
+All the Commands WaddieBot has are Listed here in order of who can use what command.
 Next to the Command stands a tap saying what function the command has.
 
-##### Short links
-* This page: https://git.io/vPBvd
-* Who is NightBlueBot: https://git.io/v67kH (under construction)
 
-##  **Non-Sub commands** 
+##  **Commands** 
 
 Command | Function
 ------------ | -------------
 !hello | Makes the bot welcome you.
 !song | Gives the information on the Current song.
 !join | makes you join the Roulette ( can only be used when a roulette is active ) 
-!stream | Lets you see if Nightblue3's stream is Online or not.
-!nyancat | Spawns an Awesome rainbow cat.
 !props | Gives props to the DJ that is playing the current song (props will be given at the end of the song).
-!probs | Has a 50/50% chance to prop the current song.
 !eta | Gives you information about the ETA timer. the ETA timer shows when your song will be played.
 !myprops | Shows how many props you have collected.
 !rules | Gives you a link to our Community rules (read them:exclamation:).
-!getrule | Gives you a link to our Community rules (read them:exclamation:).
 !kappa | Gives you a kappa. 
 !dubx | Gives information about the Dubtrack extension. ''DUBX'' 
 !css | Gives you 2 links about how to change the Sites CSS with DUBX.
 !background | Gives you a list of people that have Submitted their backgrounds.
 !queue | Gives you a link that shows how to queue a song.
-!plops | Gives you a Plop.
-!porps | I think you ment props.
-!pops | Bubbles go *pop*.
 !ping | Pong.
 !pong | Ping.
 !english | Speak only english in chat. The commands shows you that.
@@ -44,18 +34,7 @@ Command | Function
 !cookie | Gives you a cookie.
 !clear | Shows you how to clear chat. This helps if your browser gets laggy
 !animelist | Returns two anime lists with recommendations
-!forpromoters | Gives you a snipped for promoters.
-!forproducers | We do No longer allow Producers.
 !commands | Gives you a link to the Page of Commands (this page)
-
-## RDJ (subscriber) Commands
-Command | Function
------------- | -------------
-!subsunday | Gives you information about why queue is locked in sunday
-!Residentdj | Gives you a link with information about how to become an RDJ (subscriber) and what perks you get.
-!catfact | Gives you an interesting fact about cats.
-!nb3fact | Gives you an interesting fact about NB3.
-> RDJ's can use all the Non-subscriber commands too.
 
 ## MOD commands
 Command | Function
