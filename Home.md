@@ -30,11 +30,14 @@ Command | Function
 !twitchlink | Links your account with your Twitch account.
 !skip | This command implies that you ask For a song skip.
 !videocheck | Lets you see in what Video this Video / song is available.
-!androidapp | Gives you information about the _unofficial_ Dubtrack app
+!androidapp | Gives you information about the _unofficial_ Dubtrack app.
 !cookie | Gives you a cookie.
-!clear | Shows you how to clear chat. This helps if your browser gets laggy
-!animelist | Returns two anime lists with recommendations
-!commands | Gives you a link to the Page of Commands (this page)
+!clear | Shows you how to clear chat. This helps if your browser gets laggy.
+!animelist | Returns two anime lists with recommendations.
+!commands | Gives you a link to the Page of Commands (this page).
+!streams | gives you a link of our community streamers.
+!stream "Name" | Gives a spesific Stream link of one of the 
+!discordserver | Links out community discord.
 
 ## MOD commands
 Command | Function
