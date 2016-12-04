@@ -25,7 +25,6 @@ Command | Function
 !english | Speak only english in chat. The commands shows you that.
 !gema | Gives you 2 links to bypass GEMA protected songs.
 !love% | Lets you see how much love% you have with a centain person.
-!roominfo | Gives you a small summary of our Room.
 !lastplayed | Lets you see when this song was last played.
 !twitchlink | Links your account with your Twitch account.
 !skip | This command implies that you ask For a song skip.
