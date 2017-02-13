@@ -12,7 +12,6 @@ Command | Function
 !song | Gives the information on the Current song.
 !join | makes you join the Roulette ( can only be used when a roulette is active ) 
 !props | Gives props to the DJ that is playing the current song (props will be given at the end of the song).
-!eta | Gives you information about the ETA timer. the ETA timer shows when your song will be played.
 !myprops | Shows how many props you have collected.
 !rules | Gives you a link to our Community rules (read them:exclamation:).
 !kappa | Gives you a kappa. 
